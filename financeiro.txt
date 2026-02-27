@@ -1,0 +1,12 @@
+entrada;3500;salario
+gasto;120;alimentacao
+gasto;60;transporte
+gasto;200;lazer
+gasto;45;mercado
+entrada;200;freelance
+gasto;80;internet
+gasto;150;conta_luz
+entrada;100.0;Dinheiro Devolvido de Amigo
+gasto;20.0;Alimentação
+entrada;80.0;seguro
+gasto;70.0;gato
